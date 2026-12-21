@@ -26,10 +26,11 @@
     nav a.fm-link { color: #A9A9A9; font-family: "Times New Roman", Times, serif; box-sizing: border-box; max-width: 100%; }
     nav a.fm-link:focus-visible { outline-color: #A9A9A9; }
     .intro { display: contents; }
-    .channel42-face { display: block; width: 320px; max-width: 100%; height: auto; margin: 33rem auto 0; }
+    .channel42-face-link { display: block; width: 320px; max-width: 100%; margin: 31rem auto 0; }
+    .channel42-face { display: block; width: 100%; height: auto; }
     @media (max-width: 600px) {
-      .intro { display: flow-root; min-height: calc(100vh - 70px); min-height: calc(100svh - 70px); }
-      .channel42-face { margin-top: 0; }
+      .intro { display: flow-root; min-height: calc(100vh - 102px); min-height: calc(100svh - 102px); }
+      .channel42-face-link { margin-top: 0; }
     }
   </style>
   <link rel="icon" href="https://wsvl42.com/favicon.ico" sizes="any">
@@ -58,7 +59,9 @@
       </nav>
       <p class="back"><a href="https://wsvl42.com/">back</a></p>
     </div>
-    <img class="channel42-face" src="/channel42-face.jpg" width="823" height="823" alt="Grainy black-and-white face" loading="lazy" decoding="async">
+    <a class="channel42-face-link" href="https://www.youtube.com/watch?v=B0DHmxvcfJQ" aria-label="Watch The Bröken Antenna Show Interruption on YouTube">
+      <img class="channel42-face" src="/channel42-face.jpg" width="823" height="823" alt="Grainy black-and-white face" loading="lazy" decoding="async">
+    </a>
     <p class="extras-link"><a href="/extras.htm" aria-label="Extras"><span class="extras-mark" aria-hidden="true">?<span class="extras-diamond"></span>?</span></a></p>
   </main>
 </body>
